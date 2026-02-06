@@ -1,0 +1,3 @@
+- [x] Implement remove function in CartProvider (CartContext.tsx)
+- [x] Update CartItem component to include onRemove prop and remove button
+- [x] Update CartScreen to destructure remove from useCart and pass onRemove to CartItem
